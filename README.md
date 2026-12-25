@@ -1,5 +1,12 @@
 # fabricd
 
+> **Retired (December 2026).** `runlet-js` removed its egress broker support, and the
+> `runlet-wire` crate this repo builds on, in
+> [`c681667`](https://github.com/hlop3z/runlet-js/commit/c681667). To build `fabricd`, check out
+> `runlet-js` at its parent commit, `91b2cea3f66c0b0f0bcbfe3d4a56ea4e2940c35d`. MongoDB support was
+> removed from the final version; it remains in the git history. The Go rewrite described below
+> was not carried out in this repo.
+
 The **egress sidecar / broker** for [runlet](https://github.com/hlop3z/runlet-js), the
 sandboxed JavaScript execution service. `fabricd` holds the operator credential table and
 **all** the vendor drivers (Postgres, MongoDB, SMTP, Redis, AMQP/NATS, OIDC); the box holds
